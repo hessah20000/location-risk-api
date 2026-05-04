@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+onnxruntime
+pandas
+numpy
+pydantic
